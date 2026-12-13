@@ -3,4 +3,4 @@ Scratch repo for testing the agent factory
 
 ## Support
 
-Have a question? Open a GitHub issue on this repository.
+Questions go in a GitHub issue on this repository.
